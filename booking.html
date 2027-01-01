@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Service | Global ServiceHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">Global ServiceHub</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="booking.html">Booking</a>
+        </nav>
+    </header>
+
+    <main class="booking-container">
+
+        <h1>Book Your Service</h1>
+        <p>Complete the form below to request your service.</p>
+
+        <form id="bookingForm">
+
+            <label for="serviceId">Service ID</label>
+            <input type="text" id="serviceId" name="service_id" readonly required>
+
+            <label for="serviceName">Service Category</label>
+            <input type="text" id="serviceName" readonly required>
+            <label for="duration">Duration (minutes)</label>
+<input type="text" id="duration" readonly required>
+
+<label for="price">Price</label>
+<input type="text" id="price" readonly required>
+
+            <label for="customerName">Full Name</label>
+            <input type="text" id="customerName" name="customer_name"
+                placeholder="Enter your full name" required>
+
+            <label for="customerEmail">Email Address</label>
+            <input type="email" id="customerEmail" name="customer_email"
+                placeholder="Enter your email" required>
+
+            <label for="customerPhone">Phone Number</label>
+            <input type="tel" id="customerPhone" name="customer_phone"
+                placeholder="Enter your phone number"
+                pattern="[0-9]{10}" maxlength="10" required>
+
+            <label for="bookingDate">Booking Date</label>
+            <input type="date" id="bookingDate" name="booking_date" required>
+
+            <label for="bookingSlot">Available Time Slot</label>
+            <select id="bookingSlot" name="available_slot" required>
+                <option value="">Select a time slot</option>
+                <option value="09:00">09:00 AM</option>
+                <option value="11:00">11:00 AM</option>
+                <option value="15:30">03:30 PM</option>
+            </select>
+
+            <label for="notes">Additional Notes (Optional)</label>
+            <textarea id="notes" name="notes"
+                placeholder="Enter any additional information"></textarea>
+
+            <button type="submit">Confirm Booking</button>
+
+        </form>
+
+        <div id="bookingMessage" aria-live="polite"></div>
+
+    </main>
+
+    <script src="script.js"></script>
+    <script src="booking.js"></script>
+<script src="cursor.js"></script>
+</body>
+</html>

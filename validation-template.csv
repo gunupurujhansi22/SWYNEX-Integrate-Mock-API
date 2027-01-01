@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,HTTP 201 - Booking created successfully,HTTP 201 - Booking created and displayed in My Bookings,PASS,18-booking-confirmation.png
+T02,Missing or empty input,HTTP 400 - Required fields error,HTTP 400 - All required booking fields must be provided,PASS,20-missing-input-validation.png
+T03,Constraint violation,HTTP 400 - Invalid service ID,HTTP 400 - Invalid service ID,PASS,21-invalid-service-id.png

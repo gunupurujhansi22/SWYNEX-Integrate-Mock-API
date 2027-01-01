@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore and book services with Global ServiceHub.">
+    <title>Our Services | Global ServiceHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">Global<span>ServiceHub</span></a>
+
+            <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <nav id="navLinks" class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="services.html" class="active">Services</a>
+                <a href="booking.html">Booking</a>
+                <a href="index.html#about">About</a>
+            </nav>
+
+            <div class="language-controls">
+                
+<input
+    type="search"
+    id="serviceSearch"
+    placeholder="Select a category first..."
+    aria-label="Search services"
+    list="serviceSuggestions"
+>
+
+<datalist id="serviceSuggestions"></datalist>
+
+<small id="searchHint">
+    Select a category to see example search terms.
+</small>
+
+                <select id="languageSelect" aria-label="Select language">
+                    <option value="en">English</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Heading -->
+    <main>
+        <section class="services-hero">
+            <div class="container">
+                <p class="section-tag">GLOBAL SERVICEHUB</p>
+                <h1>Explore Our Services</h1>
+                <p>
+                    Find the right service, explore available time slots
+                    and book your service with ease.
+                </p>
+            </div>
+        </section>
+
+        <!-- Search and Filters -->
+        <section class="services-section">
+            <div class="container">
+
+                <div class="services-heading">
+                    <div>
+                        <h2>Available Services</h2>
+                        <p>Explore our available service options.</p>
+                    </div>
+
+                    <p id="serviceCount" aria-live="polite">
+                        Loading services...
+                    </p>
+                </div>
+
+                
+<div class="service-filters">
+
+    <input
+        type="search"
+        id="serviceSearch"
+        placeholder="Search services..."
+        aria-label="Search services"
+    >
+
+    <select id="categoryFilter" aria-label="Filter by category">
+        <option value="all">All Categories</option>
+        <option value="Sample A">Home Services</option>
+        <option value="Sample B">Appliance Services</option>
+        <option value="Sample C">Maintenance Services</option>
+    </select>
+
+    <select id="slotFilter" aria-label="Filter by available time">
+        <option value="all">All Available Slots</option>
+        <option value="09:00">09:00 AM</option>
+        <option value="11:00">11:00 AM</option>
+        <option value="15:30">03:30 PM</option>
+    </select>
+
+</div>
+
+
+                <!-- Service Cards -->
+                <div id="serviceGrid" class="service-grid" aria-live="polite">
+                    <p>Loading available services...</p>
+                </div>
+
+                <p id="serviceMessage" role="status"></p>
+
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="services-cta">
+            <div class="container">
+                <h2>Ready to Book a Service?</h2>
+                <p>Choose a service and continue to the booking page.</p>
+                <a href="booking.html" class="btn btn-primary">
+                    Book a Service
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Global ServiceHub. All rights reserved.</p>
+            <p>Connecting people with services worldwide.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="services.js"></script>
+     <script src="cursor.js"></script>
+</body>
+</html>

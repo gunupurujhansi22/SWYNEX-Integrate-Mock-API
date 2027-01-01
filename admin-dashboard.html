@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Global ServiceHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-page">
+
+    <div class="admin-layout">
+
+        <aside class="admin-sidebar">
+            <div class="admin-brand">
+                <div class="brand-icon">G</div>
+                <div>
+                    <h2>ServiceHub</h2>
+                    <span>ADMIN PANEL</span>
+                </div>
+            </div>
+
+            <p class="sidebar-label">MAIN MENU</p>
+
+            <nav class="admin-nav">
+                <a href="#dashboard" class="active">▦ Dashboard</a>
+                <a href="#bookings">▤ Bookings</a>
+                <a href="#analytics">▥ Analytics</a>
+                <a href="services.html">⚙ Services</a>
+                <a href="index.html">⌂ Back to Home</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="admin-avatar">A</div>
+                <div>
+                    <strong>Administrator</strong>
+                    <small>Dashboard Overview</small>
+                </div>
+            </div>
+        </aside>
+
+        <main class="admin-main" id="dashboard">
+
+            <header class="admin-topbar">
+                <div>
+                    <h1>Dashboard Overview</h1>
+                    <p>Welcome to your service management dashboard.</p>
+                </div>
+
+                <a href="index.html" class="view-site-btn">
+                    View Website ↗
+                </a>
+            </header>
+
+            <section class="admin-welcome">
+                <div>
+                    <span>GLOBAL SERVICEHUB</span>
+                    <h2>Manage your services efficiently.</h2>
+                    <p>Track bookings and monitor service performance.</p>
+                </div>
+                <div class="welcome-symbol">✦</div>
+            </section>
+
+            <section class="dashboard-stats">
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Total Bookings</span>
+                        <div class="stat-icon blue-icon">▤</div>
+                    </div>
+                    <p id="totalBookings">0</p>
+                    <small>All booking records</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Confirmed</span>
+                        <div class="stat-icon green-icon">✓</div>
+                    </div>
+                    <p id="confirmedBookings">0</p>
+                    <small>Successfully confirmed</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Cancelled</span>
+                        <div class="stat-icon red-icon">×</div>
+                    </div>
+                    <p id="cancelledBookings">0</p>
+                    <small>Cancelled records</small>
+                </div>
+
+            </section>
+
+            <section class="admin-content-card" id="bookings">
+                <div class="section-title">
+                    <div>
+                        <h2>Recent Bookings</h2>
+                        <p>Overview of customer booking activity.</p>
+                    </div>
+                    <span class="live-label">LOCAL DATA</span>
+                </div>
+
+                <div class="table-container">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>BOOKING ID</th>
+                                <th>SERVICE</th>
+                                <th>CUSTOMER</th>
+                                <th>DATE</th>
+                                <th>TIME SLOT</th>
+                                <th>STATUS</th>
+                            </tr>
+                        </thead>
+                        <tbody id="bookingTableBody"></tbody>
+                    </table>
+                </div>
+
+                <p id="emptyMessage" class="empty-message"></p>
+            </section>
+
+            <section class="analytics-section" id="analytics">
+                <div class="analytics-heading">
+                    <div>
+                        <h2>Service Analytics</h2>
+                        <p>Understand your booking performance.</p>
+                    </div>
+                </div>
+
+                <div class="analytics-grid">
+
+                    <div class="analytics-card">
+                        <h3>Most Booked Category</h3>
+                        <p class="analytics-description">
+                            Category with the highest booking count.
+                        </p>
+                        <div class="most-booked-result">
+                            <div class="analytics-icon">★</div>
+                            <strong id="mostBookedCategory">
+                                Calculating...
+                            </strong>
+                        </div>
+                    </div>
+
+                    <div class="analytics-card">
+                        <h3>Booking Status</h3>
+                        <p class="analytics-description">
+                            Confirmed and cancelled bookings.
+                        </p>
+                        <div class="status-chart">
+                            <div class="donut-chart" id="statusDonut">
+                                <div class="donut-center">
+                                    <strong id="chartTotal">0</strong>
+                                    <span>Bookings</span>
+                                </div>
+                            </div>
+                            <div id="bookingAnalytics"
+                                 class="chart-legend"></div>
+                        </div>
+                    </div>
+
+                    <div class="analytics-card category-card">
+                        <h3>Category Performance</h3>
+                        <p class="analytics-description">
+                            Booking distribution by category.
+                        </p>
+                        <div id="categoryAnalytics"></div>
+                    </div>
+
+                </div>
+            </section>
+
+            <footer class="admin-footer">
+                Global ServiceHub Admin Panel
+                <span>Frontend demonstration · Local browser data</span>
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="admin.js"></script>
+    <script src="cursor.js"></script>
+</body>
+</html>

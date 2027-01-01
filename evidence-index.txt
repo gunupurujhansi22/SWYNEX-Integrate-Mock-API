@@ -1,0 +1,17 @@
+c:\Users\Jhansi27\Pictures\Screenshots\01-homepage-top.png
+c:\Users\Jhansi27\Pictures\Screenshots\02-homepage-middle.png
+c:\Users\Jhansi27\Pictures\Screenshots\03-homepage-bottom.png
+c:\Users\Jhansi27\Pictures\Screenshots\04-services-top.png
+c:\Users\Jhansi27\Pictures\Screenshots\05-services-middle.png
+c:\Users\Jhansi27\Pictures\Screenshots\06-services-bottom.png
+c:\Users\Jhansi27\Pictures\Screenshots\07-booking-top.png
+c:\Users\Jhansi27\Pictures\Screenshots\08-booking-bottom.png
+c:\Users\Jhansi27\Pictures\Screenshots\09-admin-dashboard-top.png
+c:\Users\Jhansi27\Pictures\Screenshots\10-admin-dashboard-bottom.png
+c:\Users\Jhansi27\Pictures\Screenshots\11-mobile-responsive.png
+C:\Users\Jhansi27\Pictures\Screenshots\12-booking-form-validation.png
+C:\Users\Jhansi27\Pictures\Screenshots\13-booking-confirmation.png
+C:\Users\Jhansi27\Pictures\Screenshots\14-my-bookings.png
+C:\Users\Jhansi27\Pictures\Screenshots\15-missing-input-validation.png
+C:\Users\Jhansi27\Pictures\Screenshots\16-invalid-phone-validation.png
+C:\Users\Jhansi27\Pictures\Screenshots\17-api-services.png
